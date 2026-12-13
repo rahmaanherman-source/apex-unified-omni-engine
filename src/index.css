@@ -1,0 +1,12 @@
+/* APEX Unified Omni-Engine — Tailwind CSS v4 entry (blueprint, Dec 12, 2026).
+   APEX look locked: obsidian base, gold accents, electric mint/blue sparingly.
+   Upgrade function, never look. */
+@import "tailwindcss";
+
+@layer base {
+  body {
+    background-color: #07070b;
+    color: #ffffff;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+}
